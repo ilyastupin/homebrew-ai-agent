@@ -1,9 +1,9 @@
 class InpointClaude < Formula
   desc "Inpoint Claude Code agent — runs Claude Agent SDK sessions for ai.inpoint.dev"
   homepage "https://ai.inpoint.dev/claude"
-  version "0.4.23"
-  url "https://raw.githubusercontent.com/ilyastupin/homebrew-ai-agent/master/inpoint-claude-0.4.23.tar.gz"
-  sha256 "99bcbe26cfbd9389088d180ef2ad754e75ae4547ebb618031cc95fc614425858"
+  version "0.4.24"
+  url "https://raw.githubusercontent.com/ilyastupin/homebrew-ai-agent/master/inpoint-claude-0.4.24.tar.gz"
+  sha256 "e766569663903415fbc0b31eb558c0d5e60f95e38af32cdd3d7290996ebc3cbe"
   license :cannot_represent
 
   depends_on "node"
